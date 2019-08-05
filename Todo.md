@@ -9,11 +9,13 @@
 - Leave Game
     - Terminate game if player1 leaves
     - Pending if player2 leaves
+- Add game instructions on the game screen
 - Clean up info callbacks on GameLive
 - Delegate :set_islands and :guessed_coordinates info callbacks to BoardLive
 - Make the UI better
 - Add basic auth
 - Create a Lobby
+- Add game start instructions on the lobby screen
 - Build a lobby chat so players can talk
 - Internationalization with gettext
 - Add a select2 dropdown on the "game" select with a list of running games
