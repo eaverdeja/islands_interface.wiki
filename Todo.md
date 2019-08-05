@@ -1,7 +1,6 @@
 # Todo
 
 - Show missed coordinates on opponent board
-- Build a chat so players can talk
 - Darken a tile on mouseover
 - Change cursor display when mouseover on tile
 - End a Game
@@ -13,11 +12,12 @@
 - Clean up info callbacks on GameLive
 - Delegate :set_islands and :guessed_coordinates info callbacks to BoardLive
 - Make the UI better
-    - Terminate game if player1 leaves
 - Add basic auth
 - Create a Lobby
+- Build a lobby chat so players can talk
 - Internationalization with gettext
 - Add a select2 dropdown on the "game" select with a list of running games
+- Build a game chat so players can talk
 - Deploy on Gigalixir
 
 ## Event & Info callbacks
